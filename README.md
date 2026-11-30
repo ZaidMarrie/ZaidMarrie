@@ -13,7 +13,7 @@ Also on · [LinkedIn](https://linkedin.com/in/zaidmarrie) · [Instagram](https:/
 
 ## Featured work
 
-- **Ethereal**: [one-line outcome]. `Next.js` `Sanity` `Zustand`. [Live](https://ethereal-fashion-store-web.vercel.app)
+- **[Ethereal](https://github.com/ZaidMarrie/ethereal-store)**: [one-line outcome]. `Next.js` `Sanity` `Zustand`. [Live](https://ethereal-fashion-store-web.vercel.app)
 - **[Baardman](https://github.com/ZaidMarrie/baardman)**: [one-line outcome]. `Next.js` `Sanity` `Shopify` `TypeScript`.
 - **[Bang Retail](https://github.com/ZaidMarrie/bang-retail)**: [one-line outcome]. `Next.js` `Sanity` `Shopify` `TypeScript`.
 
