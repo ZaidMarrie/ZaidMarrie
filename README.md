@@ -32,6 +32,4 @@ Also on · [LinkedIn](https://linkedin.com/in/zaidmarrie) · [Instagram](https:/
 
 Reach me through [basqaidstudio.com](https://basqaidstudio.com).
 
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/lekoels27)
-
 <!-- FOOTER BANNER: add image here -->
