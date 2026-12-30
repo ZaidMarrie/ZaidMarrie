@@ -10,12 +10,14 @@ permissions:
 
 jobs:
   update-readme:
+    # Skipped until the Beehiiv feed URL is saved as a repository variable.
+    if: vars.NEWSLETTER_FEED_URL != ''
     runs-on: ubuntu-latest
     steps:
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: LATEST
-          feed_list: "https://basqaidstudio.com/rss.xml"
+          feed_list: ${{ vars.NEWSLETTER_FEED_URL }}
           max_post_count: 3
           commit_message: "Update latest blog posts"
           template: "- [$title]($url) · $date\n"
