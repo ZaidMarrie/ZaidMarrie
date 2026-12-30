@@ -1,8 +1,8 @@
 # Zaid Marrie
 
-**[TAGLINE]**
+**I design and build online stores for DTC brands in the fashion, beauty, and wellness space.**
 
-[CURRENTLY]
+I'm currently validating my flagship offer and getting started with content creation through written content on LinkedIn and a weekly newsletter. 
 
 [![Website](https://img.shields.io/badge/Basqaid_Studio-000000?logo=safari&logoColor=white)](https://basqaidstudio.com)
 [![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/zaidmarrie)
@@ -26,10 +26,11 @@ Also on · [LinkedIn](https://linkedin.com/in/zaidmarrie) · [Instagram](https:/
 ## Latest posts
 
 <!-- LATEST:START -->
+
 <!-- LATEST:END -->
 
 ## Get in touch
 
-Reach me through [basqaidstudio.com](https://basqaidstudio.com).
+Reach me through [basqaidstudio.com](https://basqaidstudio.com). 
 
 <!-- FOOTER BANNER: add image here -->
